@@ -1,0 +1,27 @@
+# Backups & tests
+backup_*
+anotherbackup*
+hello.py
+New Try/
+Design2/
+Design2.zip
+*_Test*/
+TruFor_Batch_Test/
+TruFor_Integration*/
+TruFor_Local_Ou*/
+TruFor_Results/
+UniFD_Local_Test*
+.trashed-*
+
+# Sample images & output
+AI generated im*/
+*.jpg
+*.png
+analysis_history.json
+
+# Secrets & system files
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
